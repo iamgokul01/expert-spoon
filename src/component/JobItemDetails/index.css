@@ -1,0 +1,205 @@
+/* --- PAGE LAYOUT --- */
+.job-details-page-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+}
+
+.job-details-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 0;
+  width: 90%;
+  max-width: 1110px;
+  margin: auto;
+}
+
+.job-details-view-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- MAIN JOB CARD --- */
+.job-details-card {
+  background-color: #272727;
+  border-radius: 10px;
+  padding: 30px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.description-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.visit-link {
+  color: #4f46e5;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.details-heading {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+
+.details-description {
+  color: #f1f5f9;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* --- SKILLS SECTION --- */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  width: calc(33.33% - 20px); /* 3 columns on desktop */
+}
+
+.skill-image {
+  width: 40px;
+  margin-right: 15px;
+}
+
+.skill-name {
+  color: #f1f5f9;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* --- LIFE AT COMPANY SECTION --- */
+.life-at-company-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.life-description {
+  width: 65%;
+}
+
+.life-image {
+  width: 30%;
+  border-radius: 8px;
+}
+
+/* --- SIMILAR JOBS SECTION --- */
+.similar-jobs-heading {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.similar-jobs-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+}
+
+.similar-job-card {
+  background-color: #272727;
+  border-radius: 10px;
+  padding: 24px;
+  width: calc(33.33% - 14px); /* 3 cards per row */
+  display: flex;
+  flex-direction: column;
+}
+
+.similar-company-logo {
+  width: 50px;
+}
+
+.similar-job-title {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.similar-desc-heading {
+  font-size: 16px;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.similar-loc-emp {
+  margin-top: 20px;
+}
+
+/* --- RESPONSIVE ADJUSTMENTS --- */
+@media screen and (max-width: 768px) {
+  .life-at-company-container {
+    flex-direction: column;
+  }
+
+  .life-description {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .life-image {
+    width: 100%;
+  }
+
+  .skill-item {
+    width: calc(50% - 20px); /* 2 columns on mobile */
+  }
+
+  .similar-job-card {
+    width: 100%; /* 1 card per row on mobile */
+  }
+}
+
+/* --- STATUS VIEWS (LOADING & FAILURE) --- */
+.loader-container,
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  text-align: center;
+}
+
+.loading-text {
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.failure-image {
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+.failure-heading {
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.failure-description {
+  color: #f1f5f9;
+  font-size: 16px;
+  margin-bottom: 20px;
+}

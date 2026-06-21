@@ -1,0 +1,45 @@
+.bg-login {
+  background-color: #202020;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background-color: #272727;
+  padding: 20px;
+}
+
+label {
+  color: #cbd5e1;
+  font-weight: bold;
+  font-family: Roboto;
+}
+
+input {
+  border: 1px solid #cbd5e1;
+  background-color: transparent;
+  padding: 10px;
+  border-radius: 4px;
+  color: white;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+button {
+  background-color: #6366f1;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-family: Roboto;
+  border-radius: 6px;
+  font-weight: bold;
+  padding: 10px;
+}

@@ -1,0 +1,46 @@
+/* --- NOT FOUND PAGE LAYOUT --- */
+.not-found-page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #000000;
+}
+
+.not-found-content-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1; /* Pushes the content to fill the remaining space below the header */
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* --- IMAGE & TYPOGRAPHY --- */
+.not-found-image {
+  width: 90%;
+  max-width: 400px;
+  margin-bottom: 30px;
+}
+
+@media screen and (min-width: 768px) {
+  .not-found-image {
+    max-width: 500px;
+  }
+}
+
+.not-found-heading {
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.not-found-description {
+  color: #7e858e;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-top: 0;
+}
